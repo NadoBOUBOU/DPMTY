@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DPMTY WORLD - Deep Mentality</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">
+      <img src="images/logo.jpeg" alt="Logo">
+      <span>DPMTY WORLD</span>
+    </div>
+    <nav id="nav">
+      <ul>
+        <li><a href="#home">Accueil</a></li>
+        <li><a href="#articles">Articles</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="burger" onclick="toggleMenu()">☰</div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="hero-text">
+     
+      
+      <a href="#articles" class="btn">Voir les articles</a>
+    </div>
+  </section>
+  
+
+  <!-- ARTICLES -->
+  <section id="articles" class="articles">
+    <h2>Nos Articles</h2>
+    <div class="grid">
+      <!-- Bonnet -->
+      <div class="card">
+        <img src="images/bonnet3.jpeg" alt="Bonnet">
+        <h3>Bonnet</h3>
+        <p>2500 FCFA</p>
+        <button class="btn" onclick="openModal('Bonnet', '2500 FCFA', ['images/bonnet1.jpeg','images/bonnet2.jpeg'])">Voir plus</button>
+      </div>
+      <!-- T-shirt -->
+      <div class="card">
+        <img src="images/tshirt1.jpeg" alt="T-shirt">
+        <h3>T-shirt</h3>
+        <p>7000 FCFA</p>
+        <button class="btn" onclick="openModal('T-shirt', '7000 FCFA', ['images/tshirt1.jpeg','images/tshirt2.jpeg'])">Voir plus</button>
+      </div>
+      <!-- Crop Top -->
+      <div class="card">
+        <img src="images/crop1.jpeg" alt="Crop Top">
+        <h3>Crop Top</h3>
+        <p>3500 FCFA</p>
+        <button class="btn" onclick="openModal('Crop Top', '3500 FCFA', ['images/crop2.jpeg','images/crop3.jpeg'])">Voir plus</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODAL -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <img id="mainImage" src="" alt="Produit">
+      <div id="thumbnails"></div>
+      <h3 id="productName"></h3>
+      <p id="productPrice"></p>
+      <a id="whatsappBtn" class="btn" target="_blank">Commander via WhatsApp</a>
+    </div>
+  </div>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>Pour vos commandes ou questions, contactez-nous sur WhatsApp</p>
+    <a href="https://wa.me/2250713210102" target="_blank" class="btn">WhatsApp</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>DPMTY WORLD - Deep Mentality</p>
+   <div class="socials">
+  <a href="#"><i class="fab fa-facebook-f"></i></a>
+  <a href="#"><i class="fab fa-twitter"></i></a>
+  <a href="#"><i class="fab fa-instagram"></i></a>
+</div>
+  </footer>
+
+  <!-- Bouton flottant WhatsApp -->
+  <a href="https://wa.me/2250713210102" target="_blank" class="whatsapp-float">💬</a>
+
+  <script src="script.js"></script>
+</body>
+</html>

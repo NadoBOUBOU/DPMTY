@@ -1,0 +1,154 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #657e7fbf;
+  color: #000;
+}
+/* Menu principal en gras et moderne */
+header ul li a {
+  font-family: 'Poppins', sans-serif; /* moderne */
+  font-weight: 700;                  /* bien gras */
+  font-size: 1em;                    /* taille standard, tu peux ajuster */
+  color: #fff;                        /* couleur du texte */
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+header ul li a:hover {
+  color: #25d366; /* couleur au survol, ici vert WhatsApp par exemple */
+}
+
+/* HEADER */
+header {
+  background: #000;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+}
+header .logo img { height: 40px; margin-right: 10px; }
+header ul { list-style: none; display: flex; gap: 20px; }
+header a { color: #fff; text-decoration: none; }
+.burger { display: none; cursor: pointer; }
+
+/* HERO */
+.hero {
+  background: url('images/acc.jpeg') center/cover no-repeat;
+  height: 60vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.hero h1 { font-size: 3em; color: #fff; }
+.hero p { color: #fff; }
+.btn {
+  background: green;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  text-decoration: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* ARTICLES */
+.articles { padding: 40px; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+.card {
+  background: #ccc;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+.card:hover { transform: scale(1.05); }
+.card img { width: 100%; height: 250px; object-fit: cover; border-radius: 10px; }
+
+/* MODAL */
+.modal { display: none; position: fixed; top:0; left:0; width:100%; height:100%; background: rgba(0,0,0,0.8); justify-content:center; align-items:center; }
+.modal-content { background:#fff; padding:20px; border-radius:10px; text-align:center; max-width:500px; width:90%; position: relative; }
+.modal-content img { width:100%; height:300px; object-fit: cover; border-radius:10px; }
+.close { position:absolute; top:10px; right:20px; font-size:28px; font-weight:bold; color:#000; cursor:pointer; }
+.close:hover { color:red; }
+#thumbnails img { width:80px; height:80px; object-fit: cover; margin:5px; cursor:pointer; border-radius:5px; }
+
+/* CONTACT */
+.contact { text-align:center; padding:40px; }
+
+/* FOOTER */
+footer .socials a {
+  color: #fff;
+  margin: 0 10px;
+  font-size: 20px;
+  transition: color 0.3s;
+}
+footer {
+  background: #000; /* ton fond reste noir */
+  color: #fff;       /* le texte blanc par défaut */
+  text-align: center;
+  padding: 20px;
+}
+footer .socials {
+  display: flex;
+  justify-content: center; /* centre horizontalement */
+  align-items: center;     /* centre verticalement si besoin */
+  gap: 15px;               /* espace entre les icônes */
+  margin-top: 10px;
+}
+footer .socials a:hover {
+  color: #1da1f2; /* bleu Twitter par exemple */
+}
+/* Bouton WhatsApp flottant */
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25d366; /* vert WhatsApp officiel */
+  color: #fff;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 28px;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  transition: transform 0.2s, box-shadow 0.2s;
+  z-index: 1000;
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.4);
+}
+/* Responsive */
+@media(max-width:768px){
+  .burger { display:block; }
+  nav ul { display:none; flex-direction:column; background:#000; }
+  nav.active ul { display:flex; }
+}
+.logo {
+  display: flex;
+  align-items: center; /* aligne verticalement */
+  gap: 10px;
+}
+
+.logo img {
+  height: 40px;
+}
+
+.logo-text {
+  font-size: 1.5em;
+  font-weight: bold;
+  color: white;
+  line-height: 1; /* évite que le texte descende trop bas */
+}
